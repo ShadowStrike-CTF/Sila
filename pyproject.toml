@@ -2,13 +2,13 @@
 # Aut Viam Inveniam Aut Faciam
 
 [build-system]
-requires = ["hatchling"]
+requires = ["hatchling==1.33.0"]
 build-backend = "hatchling.build"
 
 [project]
 name = "sila"
 version = "1.0.0"
-description = "Forensic evidence management. Part of the Strategos Suite."
+description = "Strategos tool. Coming soon."
 readme = "README.md"
 license = {text = "Proprietary"}
 authors = [
@@ -29,3 +29,6 @@ classifiers = [
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/sila"]
+
+[tool.hatch.build.targets.sdist]
+exclude = ["TEMPLATE_GUIDE.md", "CLAUDE.md", "CLAUDE.local.md"]
